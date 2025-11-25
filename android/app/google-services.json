@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "837691279425",
+    "project_id": "mybank-ef4e1",
+    "storage_bucket": "mybank-ef4e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:837691279425:android:d611509333f7826cbe1ec0",
+        "android_client_info": {
+          "package_name": "com.example.my_bank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIuBPPqtQDEVFme456iRFkaRW2MH85Vcc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:837691279425:android:6ab7a701a4c9e824be1ec0",
+        "android_client_info": {
+          "package_name": "com.example.mybank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIuBPPqtQDEVFme456iRFkaRW2MH85Vcc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:837691279425:android:8c1ed6816425ea49be1ec0",
+        "android_client_info": {
+          "package_name": "com.mybank.my_bank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIuBPPqtQDEVFme456iRFkaRW2MH85Vcc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
